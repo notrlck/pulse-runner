@@ -1,0 +1,11 @@
+[package]
+name = "pulse-runner"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Dependency-free command benchmarker that emits pulse-guardrail-compatible metrics"
+license = "MIT"
+repository = "https://github.com/notrlck/pulse-runner"
+authors = ["notrlck"]
+
+[dependencies]

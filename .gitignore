@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+**/*.rs.bk
+Cargo.lock.orig
+
+# Local measurement output
+metrics.json
+*.result.json
+benchmarks/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local environment
+.env
+.env.*
+!.env.example

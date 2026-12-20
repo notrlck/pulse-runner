@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "suite": "pulse-runner-demo",
+  "description": "Thresholds for a command timed with: pulse-runner --name demo --runs 5 --warmup 1 --json -- <command>",
+  "gate_rules": {
+    "max_failures": 0,
+    "max_holds": 1,
+    "exit_codes": {
+      "PASS": 0,
+      "FAIL": 1,
+      "HOLD": 2
+    }
+  },
+  "metrics": [
+    {
+      "id": "demo_p50_ms",
+      "label": "command p50",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "baseline": 250.0,
+      "hold_pct": 10.0,
+      "fail_pct": 25.0,
+      "aggregate": "median"
+    },
+    {
+      "id": "demo_p95_ms",
+      "label": "command p95",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "baseline": 400.0,
+      "hold_pct": 10.0,
+      "fail_pct": 25.0,
+      "aggregate": "median"
+    },
+    {
+      "id": "demo_samples_ms",
+      "label": "command samples",
+      "unit": "ms",
+      "direction": "lower_is_better",
+      "baseline": 250.0,
+      "hold_pct": 10.0,
+      "fail_pct": 25.0,
+      "aggregate": "median",
+      "max_noise_pct": 15.0
+    }
+  ]
+}
